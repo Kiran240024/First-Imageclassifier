@@ -1,0 +1,31 @@
+models.now/happysadclassifier.h5
+# -----------------------------
+# VS Code workspace settings
+# -----------------------------
+.vscode/              # VS Code project settings folder
+
+# -----------------------------
+# Jupyter notebook temp files
+# -----------------------------
+.ipynb_checkpoints/   # auto-saved notebook checkpoints
+
+# -----------------------------
+# Python cache files
+# -----------------------------
+__pycache__/
+*.pyc
+*.pyo
+
+# -----------------------------
+# Log and temporary files
+# -----------------------------
+*.log
+*.tmp
+*.bak
+
+# -----------------------------
+# OS-specific files
+# -----------------------------
+.DS_Store            # macOS
+Thumbs.db            # Windows
+
